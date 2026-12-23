@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer Cyber Shield Frame (Safe Zone: 24..84) -->
+    <path
+        android:fillColor="#0E141F"
+        android:pathData="M54,24 L78,33 L78,55 C78,69.5 67.5,80 54,84 C40.5,80 30,69.5 30,55 L30,33 Z"
+        android:strokeColor="#00E5FF"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.5" />
+
+    <!-- Inner Hexagonal Circuit Frame -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M54,32 L70,40 L70,56 C70,65 63,72 54,75 C45,72 38,65 38,56 L38,40 Z"
+        android:strokeColor="#00FF9D"
+        android:strokeLineJoin="round"
+        android:strokeWidth="1.5" />
+
+    <!-- Neural HUD Crosshairs & Traces -->
+    <path
+        android:pathData="M54,36 L54,45 M54,62 L54,70 M41,53 L47,53 M61,53 L67,53"
+        android:strokeColor="#00E5FF"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.8" />
+
+    <!-- Core AI Node -->
+    <path
+        android:fillColor="#00FF9D"
+        android:pathData="M54,47 A6,6 0 1,1 53.99,47 Z" />
+
+    <!-- Inner Core Ring -->
+    <path
+        android:fillColor="#06090F"
+        android:pathData="M54,50 A3,3 0 1,1 53.99,50 Z" />
+
+    <!-- Corner Circuit Nodes -->
+    <path
+        android:fillColor="#9D4EDD"
+        android:pathData="M43,43 A2,2 0 1,1 42.99,43 Z M65,43 A2,2 0 1,1 64.99,43 Z M43,63 A2,2 0 1,1 42.99,63 Z M65,63 A2,2 0 1,1 64.99,63 Z" />
+</vector>

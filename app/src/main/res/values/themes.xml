@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Framework Material parent avoids unused AppCompat/MDC View dependencies in pure Compose -->
+    <style name="Theme.CyberWinAI" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/cyber_black</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <color name="cyber_black">#FF06090F</color>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CYBER WIN AI</string>
+    <string name="app_subtitle">CYBERSECURITY INTELLIGENCE PLATFORM</string>
+
+    <!-- Navigation Labels -->
+    <string name="nav_dashboard">Command</string>
+    <string name="nav_browser">Browser</string>
+    <string name="nav_analysis">Analysis</string>
+    <string name="nav_performance">Bot Perf</string>
+    <string name="nav_history">History</string>
+    <string name="nav_reports">Reports</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Statistical Transparency & Disclaimers -->
+    <string name="disclaimer_statistical_only">Historical frequencies do not guarantee future outcomes. Independent draws cannot be predicted with certainty.</string>
+    <string name="label_historical_frequency">Historical Frequency</string>
+    <string name="label_experimental_estimate">Experimental Estimate</string>
+    <string name="label_verified_outcome">Verified Outcome</string>
+</resources>
